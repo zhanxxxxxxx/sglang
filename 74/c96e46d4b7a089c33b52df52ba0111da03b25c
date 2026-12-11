@@ -1,0 +1,23 @@
+python/sglang/srt/entrypoints/openai/serving_chat.py
+  s_1a824a88613044::t_a795c855750350 1431
+python/sglang/srt/managers/io_struct.py
+  s_1a824a88613044::t_f70c3b2ef43170 233,1151
+python/sglang/srt/multimodal/processors/hy_v4_vl.py
+  s_1a824a88613044::t_5117a04c75d1eb 158-165,191-195,202,205,207,216-218,223,249,254-258,261-265,368-369,376,382,388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74c96e46d4b7a089c33b52df52ba0111da03b25c",
+  "prompts": {},
+  "sessions": {
+    "s_1a824a88613044": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20657-ced7-7690-aa15-bc06f85ac9c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  }
+}
