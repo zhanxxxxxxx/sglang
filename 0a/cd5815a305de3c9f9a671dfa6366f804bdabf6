@@ -1,0 +1,32 @@
+python/sglang/srt/function_call/hunyuan_detector.py
+  s_1a824a88613044::t_a06eb63a196299 15-17,469-471
+  s_1a824a88613044::t_2d61238fa7a28a 310-325,329-330,336-340
+test/registered/unit/function_call/test_hunyuan_oneof.py
+  s_1a824a88613044::t_2d61238fa7a28a 6,56-66
+  s_1a824a88613044::t_c4a4bf7332823e 67
+python/sglang/srt/function_call/utils.py
+  s_1a824a88613044::t_a06eb63a196299 595-601
+  s_1a824a88613044::t_d79c6f9925a6a4 606-617
+  s_1a824a88613044::t_2d61238fa7a28a 574-594,602-605,618-619
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0acd5815a305de3c9f9a671dfa6366f804bdabf6",
+  "prompts": {},
+  "sessions": {
+    "s_1a824a88613044": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20657-ced7-7690-aa15-bc06f85ac9c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2d61238fa7a28a": 195,
+    "t_a06eb63a196299": 195,
+    "t_d79c6f9925a6a4": 195
+  }
+}
