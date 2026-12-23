@@ -1,0 +1,22 @@
+python/sglang/kernels/ops/attention/fla/kda.py
+  h_cbb782975e944c 1070-1079,1100,1152
+python/sglang/srt/layers/attention/linear/kda_backend.py
+  h_cbb782975e944c 555-592
+python/sglang/srt/layers/attention/linear/kernels/kda_triton.py
+  h_cbb782975e944c 253-275
+python/sglang/srt/model_executor/runner/base_runner.py
+  h_cbb782975e944c 28,305-310
+test/registered/attention/test_kda_kernels.py
+  h_cbb782975e944c 22,35-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a5078589a3a8b7e8ca9b7edc40d550eb95767b3c",
+  "prompts": {},
+  "humans": {
+    "h_cbb782975e944c": {
+      "author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  }
+}

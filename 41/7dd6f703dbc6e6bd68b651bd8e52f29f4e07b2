@@ -1,0 +1,16 @@
+python/sglang/srt/function_call/hunyuan_detector.py
+  h_cbb782975e944c 221-226,316,321
+test/registered/unit/function_call/test_hunyuan_detector.py
+  h_cbb782975e944c 279-327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "417dd6f703dbc6e6bd68b651bd8e52f29f4e07b2",
+  "prompts": {},
+  "humans": {
+    "h_cbb782975e944c": {
+      "author": "zhanxia <zhanxia030523@gmail.com>"
+    }
+  }
+}
